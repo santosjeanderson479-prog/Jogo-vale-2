@@ -1,0 +1,13 @@
+{
+  "name": "fps-multiplayer",
+  "version": "1.0.0",
+  "description": "Jogo FPS Multiplayer simples com Node.js, Socket.IO e Three.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  }
+}
